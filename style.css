@@ -1,0 +1,695 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+
+/* NAVBAR */
+
+.navbar{
+    display: flex;
+    background-color: rgb(201, 117, 131);
+    justify-content: space-evenly;
+    padding: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bolder
+}
+
+#title{
+   margin-right: 890px;
+}
+
+#symbol:hover{
+    color: gray;
+}
+
+#title:hover{
+     text-decoration: underline;
+}
+
+#home:hover{
+    text-decoration: underline;
+}
+
+#explore:hover{
+    text-decoration: underline;
+}
+
+#about:hover{
+    text-decoration: underline;
+}
+
+#contact:hover{
+    text-decoration: underline;
+}
+
+/* WELCOMEPAGE */
+
+body{
+    background-image: url(study\ image3.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    
+}
+
+#heading{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    color:black;
+    margin-top: 150px;
+    font-size: 60px;
+}
+
+#quote{
+    font-family:cursive;
+    text-align: center;
+    color: rgb(78, 75, 75);
+    font-size: 25px;
+    padding-top: 50px;
+    margin-left: 470px;
+    
+}
+ 
+#motto{
+    font-family: cursive;
+    text-align: center;
+    color:  rgb(78, 75, 75);
+    margin-top: 55px;
+    font-size: 25px;
+}
+
+#button{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+    color: white;
+    border:  4px solid black;
+    border-radius: 25px;
+    padding: 20px;
+    font-size: 20px;
+    background-color: black;
+    font-weight: bold;
+}
+
+.button{
+     margin-top: 70px;
+     margin-left: 690px;
+}
+
+#button:hover{
+    background-color: #C65572;
+    color: black;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+/* PAGE2 */
+
+#heading2{
+    display: flex;
+    justify-content: center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 50px;
+    margin-left: 90px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.optionbutton{
+    justify-content: start;
+    align-items: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 35px;
+    margin-left: 533px;
+}
+
+#optionbutton1{
+    margin-top: 50px;
+    margin-bottom: 40px;
+}
+
+#optionbutton2{
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+#optionbutton3{
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+#optionbutton4{
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+#optionbutton5{
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+#submit{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+    color: white;
+    border:  4px solid black;
+    border-radius: 25px;
+    padding: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: 20px;
+    background-color: black;
+    font-weight: bold;
+    text-align: center;
+}
+
+.submit{
+    position: relative;
+    bottom: 27px;
+    margin-left: 790px;
+}
+
+#submit:hover{
+    background-color: #C65572;
+    color: black;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+#previous{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+    color: white;
+    border:  4px solid black;
+    border-radius: 25px;
+    padding: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: 20px;
+    background-color: black;
+    font-weight: bold;
+    text-align: center;
+}
+
+.previous{
+    position: relative;
+    margin-left: 600px;
+    margin-top: 20px;
+}
+
+#previous:hover{
+    background-color: #C65572;
+    color: black;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+/* PAGE3 */
+#heading3{
+    text-align: center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 45px;
+    margin-top: 30px;
+}
+
+.option1{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+    margin-top: 15px;
+}
+
+#button1{
+    margin-top: 10px;
+}
+
+.option2{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+    margin-top: 15px;
+}
+
+#button4{
+    margin-top: 20px;
+}
+
+.option3{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+    margin-top: 15px;
+}
+
+#button7{
+    margin-top: 20px;
+}
+
+.option4{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+     margin-top: 15px;
+}
+
+#button10{
+    margin-top: 20px;
+}
+
+.option5{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+     margin-top: 15px;
+}
+
+#button13{
+    margin-top: 20px;
+}
+
+#submit1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+    color: white;
+    border:  4px solid black;
+    border-radius: 25px;
+    padding: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: 20px;
+    background-color: black;
+    font-weight: bold;
+    text-align: center;
+}
+
+.submit1{
+    position: relative;
+    bottom: 300px;
+    margin-left: 1300px;
+}
+
+#submit1:hover{
+    background-color: #C65572;
+    color: black;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+#previous1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+    color: white;
+    border:  4px solid black;
+    border-radius: 25px;
+    padding: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: 20px;
+    background-color: black;
+    font-weight: bold;
+    text-align: center;
+}
+
+.previous1{
+    position: relative;
+    bottom: 350px;
+    margin-left: 1275px;
+}
+
+#previous1:hover{
+    background-color: #C65572;
+    color: black;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transform: scale(1.05);
+}     
+
+/* PAGE4 */
+
+#heading4{
+    text-align: center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 45px;
+    margin-top: 30px;
+}
+
+#subheading{
+    text-align: center;
+    font-size: 29px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-family: cursive;
+    font-weight: 100;
+}
+
+#box1{
+    background-color: #C65572;
+    height: 200px;
+    width: 400px;
+    border: 3px solid black;
+    text-align: start;
+    font-weight: 800;
+    font-size: 20px;
+    position: relative;
+    left: 60px;
+    top: 20px;
+}
+
+#technology{
+   position: relative;
+   top: 23px;
+   left: 27px;
+}
+
+#webdevelopment{
+    text-align: center;
+}
+
+#skills{
+    margin-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+   
+#demand{
+    margin-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#scope{
+    margin-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#box2{
+    background-color: #C65572;
+    height: 200px;
+    width: 400px;
+    border: 3px solid black;
+    text-align: start;
+    font-weight: 800;
+    font-size: 20px;
+    position: relative;
+    left: 550px;
+    bottom: 205px;
+    margin-top: 20px;
+}
+
+#medical{
+    position: relative;
+    top: 23px;
+    left: 95px;
+}
+
+#doctor{
+    text-align: center;
+}
+
+#skills1{
+    margin-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+   
+#demand1{
+    margin-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#scope1{
+    margin-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#box3{
+    background-color: #C65572;
+    height: 200px;
+    width: 400px;
+    border: 3px solid black;
+    text-align: start;
+    font-weight: 800;
+    font-size: 20px;
+    position: relative;
+    left: 1040px;
+    bottom: 410px;
+}
+
+#bargraph{
+    position: relative;
+    top: 23px;
+    left: 60px;
+}
+
+#entrepreneur{
+    text-align: center;
+}
+
+#skills2{
+    margin-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+   
+#demand2{
+    margin-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#scope2{
+    margin-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#box4{
+    background-color: #C65572;
+    height: 200px;
+    width: 400px;
+    border: 3px solid black;
+    text-align: start;
+    font-weight: 800;
+    font-size: 20px;
+    position: relative;
+    bottom: 350px;
+    left: 60px;
+    
+}
+
+#palette{
+    position: relative;
+    top: 23px;
+    left: 45px;
+}
+
+#graphic{
+    text-align: center;
+}
+
+#skills3{
+    margin-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+   
+#demand3{
+    margin-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#scope3{
+    margin-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#box5{
+    background-color: #C65572;
+    height: 200px;
+    width: 410px;
+    border: 3px solid black;
+    text-align: start;
+    font-weight: 800;
+    font-size: 20px;
+    position: relative;
+    left: 550px;
+    bottom: 555px;
+}
+
+#books{
+    position: relative;
+    top: 23px;
+    left: 85px;
+}
+
+#teacher{
+    text-align: center;
+}
+
+#skills4{
+    margin-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+   
+#demand4{
+    margin-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#scope4{
+    margin-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#submit2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+    color: white;
+    border:  4px solid black;
+    border-radius: 25px;
+    padding: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: 20px;
+    background-color: black;
+    font-weight: bold;
+    text-align: center;
+}
+
+.submit2{
+    position: relative;
+    bottom: 650px;
+    margin-left: 1190px;
+}
+
+#submit2:hover{
+    background-color: #C65572;
+    color: black;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+#previous2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+    color: white;
+    border:  4px solid black;
+    border-radius: 25px;
+    padding: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: 20px;
+    background-color: black;
+    font-weight: bold;
+    text-align: center;
+}
+
+.previous2{
+    position: relative;
+    bottom: 700px;
+    margin-left: 1170px;
+}
+
+#previous2:hover{
+    background-color: #C65572;
+    color: black;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transform: scale(1.05);
+}
+
+/* PAGE5 */
+#heading5{
+    text-align: center;
+    margin-top: 150px;
+    margin-bottom: 30px;
+    font-size: 50px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+
+}
+
+#subline{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    font-size: 25px;
+    font-family: cursive;
+    font-weight: 540;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+#quotation{
+    font-size: 30px;
+    margin-left: 400px;
+}
+
+#previous3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+    color: white;
+    border:  4px solid black;
+    border-radius: 25px;
+    padding: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: 20px;
+    background-color: black;
+    font-weight: bold;
+    text-align: center;
+}
+
+.previous3{
+    position: absolute;
+    left: 580px;
+    top: 460px;
+}
+
+#previous3:hover{
+    background-color: #C65572;
+    color: black;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transform: scale(1.05);
+}
+
+#submit3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+    color: white;
+    border:  4px solid black;
+    border-radius: 25px;
+    padding: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: 20px;
+    background-color: black;
+    font-weight: bold;
+    text-align: center;
+}
+
+.submit3{
+    position: absolute;
+    top: 460px;
+    left: 760px;
+}
+
+#submit3:hover{
+    background-color: #C65572;
+    color: black;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
